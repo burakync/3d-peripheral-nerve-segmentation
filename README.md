@@ -148,12 +148,12 @@ Only the included code and artifacts are documented as confirmed results.
 
 ## Academic attribution
 
-This work was completed for the DTU course **02506 Advanced Image Analysis** as
-part of Group 19. The poster credits Burak Yenidzhe and Linnea Juul. My
+This work was completed in 2026 for the DTU course **02506 Advanced Image
+Analysis** as part of Group 19. The poster credits Burak Yenidzhe and Linnea Juul. My
 repository contribution is the MRF segmentation implementation; the poster's
 deformable-model work should not be attributed to this codebase.
 
 Course reference from the supplied poster:
 
 > Anders Bjorholm Dahl and Vedrana Andersen Dahl. *Advanced Image Analysis*.
-> DTU Compute, 2024.
+> DTU Compute.
