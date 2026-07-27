@@ -108,6 +108,13 @@ The NIfTI output uses an identity affine because physical spacing and
 orientation metadata are not available in the source script. Some commands may
 require adaptation to the original data layout or local image metadata.
 
+## Dataset preparation utilities
+
+Small command-line helpers for checking, cleaning, converting, and consistently
+renaming image datasets are documented in the
+[image checker README](tools/image_checker/README.md). These utilities are
+separate from the MRF segmentation pipeline, and no image dataset is included.
+
 ## Repository structure
 
 ```text
@@ -121,6 +128,12 @@ require adaptation to the original data layout or local image metadata.
 │   └── methodology.md
 ├── src/
 │   └── mrf_segmentation.py
+├── tools/
+│   └── image_checker/
+│       ├── README.md
+│       ├── clean_dataset.py
+│       ├── convert_and_rename_images.py
+│       └── dataset_checker.py
 ├── .gitignore
 ├── README.md
 └── requirements.txt
