@@ -25,3 +25,19 @@ outputs/
 
 # Local scratch files
 tmp/
+
+# Image checker datasets and generated files
+tools/image_checker/data/
+tools/image_checker/dataset/
+tools/image_checker/datasets/
+tools/image_checker/removed_duplicates/
+tools/image_checker/removed_images/
+tools/image_checker/dataset_report.md
+tools/image_checker/dataset_issues.csv
+tools/image_checker/**/*.jpg
+tools/image_checker/**/*.jpeg
+tools/image_checker/**/*.png
+tools/image_checker/**/*.webp
+tools/image_checker/**/*.bmp
+tools/image_checker/**/*.tif
+tools/image_checker/**/*.tiff
